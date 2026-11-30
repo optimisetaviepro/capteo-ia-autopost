@@ -1,18 +1,18 @@
-# Tableau de bord des tests — 29/11/2026 16:45
+# Tableau de bord des tests — 30/11/2026 20:35
 
-36 posts publiés relevés, 36 assez anciens (> 36 h) pour être comparés.
+32 posts publiés relevés, 32 assez anciens (> 36 h) pour être comparés.
 
 ## Tiktok — top 5
 
 | Vues | Réac. | Partages | Format | Date | Titre |
 |---|---|---|---|---|---|
-| 1895 | 112 | 3 | video | 2026-10-30 19:46 | « La mobilisation sociale est un prétexte. » 🔵 La veille du 17 octobre |
-| 1086 | 19 | 0 | video | 2026-10-31 19:02 | « On s'est fait démonter à la dernière manif. » 🔵 Un policier, 11 bles |
-| 1039 | 42 | 0 | video | 2026-10-30 22:02 | Même une figure des gilets jaunes de 2018 refuse d'y aller. 🔵 Jacline  |
-| 763 | 20 | 0 | video | 2026-11-22 21:32 | Cocktails Molotov, acide : « c'est comme ça depuis le début ». 🔵 Pour  |
-| 758 | 39 | 0 | video | 2026-11-20 21:32 | « Il faut casser les casseurs. » 🔵 Thibault de Montbrial assume : la p |
+| 766 | 21 | 0 | video | 2026-11-22 21:32 | Cocktails Molotov, acide : « c'est comme ça depuis le début ». 🔵 Pour  |
+| 759 | 39 | 0 | video | 2026-11-20 21:32 | « Il faut casser les casseurs. » 🔵 Thibault de Montbrial assume : la p |
+| 745 | 2 | 0 | video | 2026-11-22 19:07 | Interdire les manifs en centre-ville le samedi ? 🤔 A : Oui, pour les c |
+| 735 | 1 | 0 | video | 2026-11-20 19:53 | 70 000 policiers le samedi : trop ou pas assez ? 🤔 A : Pas assez B : B |
+| 734 | 2 | 1 | video | 2026-11-20 13:02 | Bloquer les lycées : un droit ou un abus ? 🟡🔵 Un syndicaliste lycéen : |
 
-Moyenne : 477 vues par post, 16.0 réactions.
+Moyenne : 411 vues par post, 12.7 réactions.
 
 ## Tests A/B
 
@@ -36,15 +36,15 @@ Pas encore assez de données (il faut 2 variantes avec des posts de plus de 36 h
 
 | Variante | Posts | Vues moy. | Réactions moy. | Partages moy. | Visionnage moy. (s) |
 |---|---|---|---|---|---|
-| 19h | 10 | 662 | 22.5 | 0.6 | 6.8 |
-| 21h | 10 | 518 | 15.4 | 0.2 | 8.2 |
-| 22h | 3 | 431 | 14.3 | 0.0 | 8.4 |
-| 13h | 9 | 361 | 12.6 | 0.3 | 8.0 |
-| 14h | 2 | 282 | 18.0 | 1.0 | 12.4 |
+| 21h | 10 | 519 | 15.5 | 0.2 | 8.1 |
+| 19h | 8 | 455 | 11.8 | 0.4 | 6.1 |
+| 13h | 8 | 406 | 14.1 | 0.4 | 8.7 |
+| 14h | 2 | 284 | 18.0 | 1.0 | 12.4 |
 | 20h | 1 | 252 | 6.0 | 0.0 | 8.4 |
+| 22h | 2 | 127 | 0.5 | 0.0 | 5.5 |
 | 23h | 1 | 0 | 0.0 | 0.0 | 0.0 |
 
-**Gagnant provisoire : 19h**
+**Gagnant provisoire : 21h**
 
 ### Carrousel photo vs diaporama vidéo avec musique vs vidéo — TikTok
 
