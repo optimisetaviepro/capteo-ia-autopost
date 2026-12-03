@@ -1,4 +1,4 @@
-# Tableau de bord des tests — 02/12/2026 04:14
+# Tableau de bord des tests — 03/12/2026 08:58
 
 32 posts publiés relevés, 32 assez anciens (> 36 h) pour être comparés.
 
@@ -12,7 +12,7 @@
 | 735 | 1 | 0 | video | 2026-11-20 19:53 | 70 000 policiers le samedi : trop ou pas assez ? 🤔 A : Pas assez B : B |
 | 734 | 2 | 1 | video | 2026-11-20 13:02 | Bloquer les lycées : un droit ou un abus ? 🟡🔵 Un syndicaliste lycéen : |
 
-Moyenne : 411 vues par post, 12.7 réactions.
+Moyenne : 412 vues par post, 12.7 réactions.
 
 ## Tests A/B
 
