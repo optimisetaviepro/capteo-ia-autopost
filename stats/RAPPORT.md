@@ -1,4 +1,4 @@
-# Tableau de bord des tests — 07/12/2026 21:01
+# Tableau de bord des tests — 08/12/2026 19:53
 
 32 posts publiés relevés, 32 assez anciens (> 36 h) pour être comparés.
 
@@ -6,7 +6,7 @@
 
 | Vues | Réac. | Partages | Format | Date | Titre |
 |---|---|---|---|---|---|
-| 779 | 22 | 0 | video | 2026-11-22 21:32 | Cocktails Molotov, acide : « c'est comme ça depuis le début ». 🔵 Pour  |
+| 781 | 22 | 0 | video | 2026-11-22 21:32 | Cocktails Molotov, acide : « c'est comme ça depuis le début ». 🔵 Pour  |
 | 759 | 39 | 0 | video | 2026-11-20 21:32 | « Il faut casser les casseurs. » 🔵 Thibault de Montbrial assume : la p |
 | 746 | 2 | 0 | video | 2026-11-22 19:07 | Interdire les manifs en centre-ville le samedi ? 🤔 A : Oui, pour les c |
 | 735 | 1 | 0 | video | 2026-11-20 19:53 | 70 000 policiers le samedi : trop ou pas assez ? 🤔 A : Pas assez B : B |
