@@ -1,4 +1,4 @@
-# Tableau de bord des tests — 12/12/2026 00:49
+# Tableau de bord des tests — 12/12/2026 23:33
 
 32 posts publiés relevés, 32 assez anciens (> 36 h) pour être comparés.
 
@@ -38,7 +38,7 @@ Pas encore assez de données (il faut 2 variantes avec des posts de plus de 36 h
 |---|---|---|---|---|---|
 | 21h | 10 | 522 | 15.6 | 0.2 | 8.0 |
 | 19h | 8 | 455 | 11.8 | 0.4 | 6.1 |
-| 13h | 8 | 409 | 14.1 | 0.6 | 8.6 |
+| 13h | 8 | 409 | 14.1 | 0.6 | 8.7 |
 | 14h | 2 | 284 | 18.0 | 1.0 | 12.4 |
 | 20h | 1 | 254 | 6.0 | 0.0 | 8.4 |
 | 22h | 2 | 127 | 0.5 | 0.0 | 5.5 |
