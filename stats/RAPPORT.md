@@ -1,6 +1,6 @@
-# Tableau de bord des tests — 15/12/2026 03:22
+# Tableau de bord des tests — 16/12/2026 03:30
 
-26 posts publiés relevés, 26 assez anciens (> 36 h) pour être comparés.
+23 posts publiés relevés, 23 assez anciens (> 36 h) pour être comparés.
 
 ## Tiktok — top 5
 
@@ -12,7 +12,7 @@
 | 736 | 2 | 1 | video | 2026-11-20 13:02 | Bloquer les lycées : un droit ou un abus ? 🟡🔵 Un syndicaliste lycéen : |
 | 735 | 1 | 0 | video | 2026-11-20 19:53 | 70 000 policiers le samedi : trop ou pas assez ? 🤔 A : Pas assez B : B |
 
-Moyenne : 464 vues par post, 13.2 réactions.
+Moyenne : 457 vues par post, 10.9 réactions.
 
 ## Tests A/B
 
@@ -36,9 +36,9 @@ Pas encore assez de données (il faut 2 variantes avec des posts de plus de 36 h
 
 | Variante | Posts | Vues moy. | Réactions moy. | Partages moy. | Visionnage moy. (s) |
 |---|---|---|---|---|---|
-| 21h | 8 | 576 | 13.4 | 0.2 | 8.0 |
-| 19h | 6 | 557 | 14.3 | 0.5 | 6.4 |
-| 13h | 7 | 468 | 16.1 | 0.7 | 9.9 |
+| 21h | 7 | 607 | 14.3 | 0.3 | 7.5 |
+| 19h | 5 | 537 | 6.0 | 0.0 | 4.6 |
+| 13h | 6 | 458 | 13.8 | 0.2 | 9.3 |
 | 14h | 2 | 284 | 18.0 | 1.0 | 12.4 |
 | 22h | 2 | 127 | 0.5 | 0.0 | 5.5 |
 | 23h | 1 | 0 | 0.0 | 0.0 | 0.0 |
