@@ -1,18 +1,18 @@
-# Tableau de bord des tests — 16/12/2026 18:27
+# Tableau de bord des tests — 17/12/2026 14:35
 
-22 posts publiés relevés, 22 assez anciens (> 36 h) pour être comparés.
+19 posts publiés relevés, 19 assez anciens (> 36 h) pour être comparés.
 
 ## Tiktok — top 5
 
 | Vues | Réac. | Partages | Format | Date | Titre |
 |---|---|---|---|---|---|
-| 787 | 22 | 0 | video | 2026-11-22 21:32 | Cocktails Molotov, acide : « c'est comme ça depuis le début ». 🔵 Pour  |
+| 790 | 22 | 0 | video | 2026-11-22 21:32 | Cocktails Molotov, acide : « c'est comme ça depuis le début ». 🔵 Pour  |
 | 761 | 39 | 0 | video | 2026-11-20 21:32 | « Il faut casser les casseurs. » 🔵 Thibault de Montbrial assume : la p |
 | 746 | 2 | 0 | video | 2026-11-22 19:07 | Interdire les manifs en centre-ville le samedi ? 🤔 A : Oui, pour les c |
+| 736 | 1 | 0 | video | 2026-11-20 19:53 | 70 000 policiers le samedi : trop ou pas assez ? 🤔 A : Pas assez B : B |
 | 736 | 2 | 1 | video | 2026-11-20 13:02 | Bloquer les lycées : un droit ou un abus ? 🟡🔵 Un syndicaliste lycéen : |
-| 735 | 1 | 0 | video | 2026-11-20 19:53 | 70 000 policiers le samedi : trop ou pas assez ? 🤔 A : Pas assez B : B |
 
-Moyenne : 461 vues par post, 11.1 réactions.
+Moyenne : 501 vues par post, 11.7 réactions.
 
 ## Tests A/B
 
@@ -36,12 +36,11 @@ Pas encore assez de données (il faut 2 variantes avec des posts de plus de 36 h
 
 | Variante | Posts | Vues moy. | Réactions moy. | Partages moy. | Visionnage moy. (s) |
 |---|---|---|---|---|---|
-| 21h | 7 | 607 | 14.3 | 0.3 | 7.5 |
-| 19h | 5 | 537 | 6.0 | 0.0 | 4.6 |
+| 21h | 6 | 653 | 15.7 | 0.3 | 7.2 |
+| 19h | 5 | 538 | 6.0 | 0.0 | 4.6 |
 | 13h | 5 | 478 | 15.6 | 0.2 | 8.9 |
-| 14h | 2 | 284 | 18.0 | 1.0 | 12.4 |
+| 14h | 1 | 278 | 19.0 | 1.0 | 9.3 |
 | 22h | 2 | 127 | 0.5 | 0.0 | 5.5 |
-| 23h | 1 | 0 | 0.0 | 0.0 | 0.0 |
 
 **Gagnant provisoire : 21h**
 
