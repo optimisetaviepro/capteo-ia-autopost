@@ -1,0 +1,25 @@
+[
+  {"id": "gj01", "account": "giletjaune", "q": "Carburant : baisser les *taxes* ?", "a": "Oui, tout de suite", "b": "Non, l'État en a besoin", "tags": "#debat #sondage #carburant #pouvoirdachat #question"},
+  {"id": "gj02", "account": "giletjaune", "q": "Référendum *citoyen* : pour ou contre ?", "a": "Pour, on doit décider", "b": "Contre, on vote déjà", "tags": "#debat #sondage #ric #democratie #question"},
+  {"id": "gj03", "account": "giletjaune", "q": "Retraite : à quel *âge* ?", "a": "62 ans ou moins", "b": "64 ans ou plus", "tags": "#debat #sondage #retraite #travail #question"},
+  {"id": "gj04", "account": "giletjaune", "q": "Vote blanc : il doit *compter* ?", "a": "Oui, comme un vrai vote", "b": "Non, ça bloquerait tout", "tags": "#debat #sondage #voteblanc #presidentielle2027 #question"},
+  {"id": "gj05", "account": "giletjaune", "q": "Pâtes, lait, œufs : *zéro TVA* ?", "a": "Oui, c'est vital", "b": "Non, les prix resteront hauts", "tags": "#debat #sondage #courses #pouvoirdachat #question"},
+  {"id": "gj06", "account": "giletjaune", "q": "Péage *gratuit* pour aller bosser ?", "a": "Oui, travailler coûte trop cher", "b": "Non, quelqu'un paiera quand même", "tags": "#debat #sondage #peage #travail #question"},
+  {"id": "gj07", "account": "giletjaune", "q": "À la fin du mois, il te *reste* quoi ?", "a": "Un peu de côté", "b": "Rien, ou un découvert", "tags": "#debat #sondage #findemois #pouvoirdachat #question"},
+
+  {"id": "gta01", "account": "chopper", "bg": "c14/3", "q": "T'as *fini* l'histoire de GTA 6 ?", "a": "Oui, terminée", "b": "Non, je traîne en ville", "tags": "#gta6 #gtavi #gta #rockstargames #pourtoi"},
+  {"id": "gta02", "account": "chopper", "bg": "c10/4", "q": "GTA 6 : tu vis *où* ?", "a": "Vice City", "b": "Leonida Keys", "tags": "#gta6 #gtavi #vicecity #gta #pourtoi"},
+  {"id": "gta03", "account": "chopper", "bg": "c02/6", "q": "Dans GTA 6, tu roules en *quoi* ?", "a": "Voiture", "b": "Moto", "tags": "#gta6 #gtavi #gta #rockstargames #pourtoi"},
+  {"id": "gta04", "account": "chopper", "bg": "c14/8", "q": "La police arrive : tu fais *quoi* ?", "a": "Je fonce, course-poursuite", "b": "Je me planque", "tags": "#gta6 #gtavi #gta #rockstargames #pourtoi"},
+  {"id": "gta05", "account": "chopper", "bg": "c14/2", "q": "Tu joues le plus avec *qui* ?", "a": "Jason", "b": "Lucia", "tags": "#gta6 #gtavi #lucia #jason #pourtoi"},
+  {"id": "gta06", "account": "chopper", "bg": "c14/6", "q": "Pas encore de GTA 6 Online : ça te *manque* ?", "a": "Oui, je n'attends que ça", "b": "Non, le solo me suffit", "tags": "#gta6 #gtavi #gtaonline #gta #pourtoi"},
+  {"id": "gta07", "account": "chopper", "bg": "c11/4", "q": "Au feu *rouge* dans GTA 6 ?", "a": "Je m'arrête, promis", "b": "C'est quoi un feu rouge ?", "tags": "#gta6 #gtavi #gta #rockstargames #pourtoi"},
+
+  {"id": "ia01", "account": null, "q": "Tu *paies* pour une IA ?", "a": "Oui, un abonnement", "b": "Jamais, le gratuit suffit", "tags": "#ia #chatgpt #claude #gemini #sondage"},
+  {"id": "ia02", "account": null, "q": "L'IA au boulot : tu le *dis* à ton chef ?", "a": "Oui, il est au courant", "b": "Non, c'est mon secret", "tags": "#ia #travail #chatgpt #bureau #sondage"},
+  {"id": "ia03", "account": null, "q": "Devoirs faits avec l'IA : *triche* ou outil ?", "a": "Triche", "b": "Outil, comme la calculatrice", "tags": "#ia #ecole #chatgpt #etudiant #sondage"},
+  {"id": "ia04", "account": null, "q": "Tu *parles* à l'IA ou tu tapes ?", "a": "Je lui parle", "b": "Je tape tout", "tags": "#ia #chatgpt #astuceia #gemini #sondage"},
+  {"id": "ia05", "account": null, "q": "Ton médecin utilise l'IA : ça te *rassure* ?", "a": "Oui, deux avis valent mieux", "b": "Non, ça m'inquiète", "tags": "#ia #sante #medecin #chatgpt #sondage"},
+  {"id": "ia06", "account": null, "q": "Tu dis *merci* à ChatGPT ?", "a": "Toujours, on ne sait jamais", "b": "Non, c'est une machine", "tags": "#ia #chatgpt #humour #claude #sondage"},
+  {"id": "ia07", "account": null, "q": "Une lettre de motivation écrite par l'IA : *OK* ?", "a": "Oui, tout le monde le fait", "b": "Non, ça se voit", "tags": "#ia #emploi #cv #chatgpt #sondage"}
+]

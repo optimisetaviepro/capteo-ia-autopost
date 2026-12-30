@@ -70,3 +70,14 @@ gh run watch
 - **Tableau de bord** : `.github/workflows/metrics.yml` lance chaque matin `scripts/metrics.py`, qui écrit
   `stats/posts.csv` et `stats/RAPPORT.md` (top 5 par réseau et verdict de chaque test). À la main :
   `gh workflow run metrics.yml`.
+
+## Relance de janvier 2027
+
+- **32 posts du 04 au 10/01/2027**, TikTok seulement (Instagram n'est plus connecté à Buffer) :
+  Capteo 12:15 (question) et 18:30 (carrousel v3), GTA 6 19:00 (question) et 12:30 un jour sur deux, gilet jaune 21:00 (question).
+- **Changer la date de départ** : `python scripts/plan_janvier.py --start AAAA-MM-JJ` (un lundi), puis `--dry-run`, commit, push.
+- **Questions du jour** : textes dans `contenu/quiz.json`, vidéos rendues par `python generator/quiz.py` dans `media/quiz/`.
+- **« ordre » est en pause** : `"paused": true` dans `accounts` (planning.json). Il partageait le TikTok de Capteo ;
+  pour le relancer, lui créer un compte, mettre son `channel_id` et retirer `paused`.
+- **Statistiques** : `metrics.py` lit maintenant tous les comptes depuis le 01/10/2026 (`--since`), avec un bilan,
+  un top 5, les formats et les créneaux de chacun. Les variantes sont classées par vues médianes.

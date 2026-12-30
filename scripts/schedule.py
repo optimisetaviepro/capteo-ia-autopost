@@ -265,6 +265,9 @@ def main():
     if data.get("tiktok_channel_id"):
         channels.append(("tiktok", data["tiktok_channel_id"], None))
     for name, acc in data.get("accounts", {}).items():
+        if acc.get("paused"):  # compte en pause : ses éléments restent au planning mais ne partent pas
+            print(f"Compte en pause : {name}")
+            continue
         channels.append((acc["network"], acc["channel_id"], name))
 
     if args.dry_run:
