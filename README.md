@@ -51,6 +51,21 @@ Les vidéos de la série « Claude Reactions » sont publiées **2 fois par jour
 - Fenêtre de programmation de **6 h** (variable `WINDOW_HOURS` du workflow) pour rester sous la limite Buffer
   de 10 posts programmés pour toute l'organisation.
 
+## Découper une vidéo YouTube en shorts
+
+`generator/shorts.py` transforme une vidéo 16:9 en shorts 1080x1920 sous-titrés : transcription, repérage des passages forts, silences coupés, cadrage sur le visage (ou image entière sur fond flou pour un écran filmé).
+
+```
+pip install -r generator/requirements-shorts.txt    # une seule fois, ffmpeg requis
+python generator/shorts.py ma-video.mp4 --analyse   # propose les passages dans shorts/ma-video/passages.json
+python generator/shorts.py ma-video.mp4 --passages shorts/ma-video/passages.json   # monte les shorts
+```
+
+- `passages.json` se corrige à la main : `debut`, `fin` (en secondes) et `titre` (affiché 4 s en haut).
+- Dire « TOP SHORT » juste après un bon passage, entre deux silences d'une seconde, le place en tête ; la phrase est retirée du montage.
+- `--transcription fichier.srt` évite la transcription automatique, `--musique 1` à `4` ajoute un fond libre de droits, `--modele medium` transcrit mieux mais plus lentement.
+- Le dossier `shorts/` est ignoré par git (dépôt public). Test sans vraie vidéo : `python generator/shorts_demo.py`.
+
 ## Lancer à la main
 
 ```
