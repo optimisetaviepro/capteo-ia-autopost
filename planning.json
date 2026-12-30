@@ -2497,6 +2497,368 @@
       "account": "giletjaune",
       "ai_label": false,
       "cover_ms": 1500
+    },
+    {
+      "at": "2027-01-04T12:15:00+01:00",
+      "type": "video",
+      "media": "quiz/ia01.mp4",
+      "text": "Tu paies pour une IA ? 🤔\n\nA : Oui, un abonnement\nB : Jamais, le gratuit suffit\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#ia #chatgpt #claude #gemini #sondage",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "networks": [
+        "tiktok"
+      ],
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-04T12:30:00+01:00",
+      "type": "video",
+      "media": "gta6/v15.mp4",
+      "text": "GTA 5 ou GTA 6 : lequel est le meilleur ? 🤔\n\n💬 Commente 5 ou 6\n👉 Abonne-toi.\n\n#gta6 #gtavi #gta #rockstargames #pourtoi",
+      "account": "chopper",
+      "ai_label": false,
+      "cover_ms": 1500,
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-04T18:30:00+01:00",
+      "type": "carousel",
+      "media": "t/92",
+      "text": "Janvier : fais baisser tes factures avec ce prompt 🧾\n\nDiagnostic de tes abonnements, script d'appel avec les objections, mail de négociation. L'IA prépare, toi tu appelles.\n\n📌 Enregistre avant ton prochain appel.\n💬 Tu paies combien ta box ?\n\n#argent #budget #economie #chatgpt #astuce",
+      "hook": "v3",
+      "networks": [
+        "tiktok"
+      ],
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-04T19:00:00+01:00",
+      "type": "video",
+      "media": "quiz/gta01.mp4",
+      "text": "T'as fini l'histoire de GTA 6 ? 🤔\n\nA : Oui, terminée\nB : Non, je traîne en ville\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#gta6 #gtavi #gta #rockstargames #pourtoi",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "account": "chopper",
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-04T21:00:00+01:00",
+      "type": "video",
+      "media": "quiz/gj01.mp4",
+      "text": "Carburant : baisser les taxes ? 🤔\n\nA : Oui, tout de suite\nB : Non, l'État en a besoin\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#debat #sondage #carburant #pouvoirdachat #question",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "account": "giletjaune",
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-05T12:15:00+01:00",
+      "type": "video",
+      "media": "quiz/ia02.mp4",
+      "text": "L'IA au boulot : tu le dis à ton chef ? 🤔\n\nA : Oui, il est au courant\nB : Non, c'est mon secret\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#ia #travail #chatgpt #bureau #sondage",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "networks": [
+        "tiktok"
+      ],
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-05T18:30:00+01:00",
+      "type": "carousel",
+      "media": "t/78",
+      "text": "4 techniques qui marchent mieux que les « codes secrets » ChatGPT 🚫\n\nQuestions d'abord, exemple, contexte, autocorrection. Ça marche aussi sur Claude et Gemini.\n\n📌 Enregistre pour ton prochain prompt.\n💬 Tu connaissais lequel ?\n\n#chatgpt #prompt #astuceia #ia #claude",
+      "hook": "v3",
+      "networks": [
+        "tiktok"
+      ],
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-05T19:00:00+01:00",
+      "type": "video",
+      "media": "quiz/gta02.mp4",
+      "text": "GTA 6 : tu vis où ? 🤔\n\nA : Vice City\nB : Leonida Keys\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#gta6 #gtavi #vicecity #gta #pourtoi",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "account": "chopper",
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-05T21:00:00+01:00",
+      "type": "video",
+      "media": "quiz/gj02.mp4",
+      "text": "Référendum citoyen : pour ou contre ? 🤔\n\nA : Pour, on doit décider\nB : Contre, on vote déjà\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#debat #sondage #ric #democratie #question",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "account": "giletjaune",
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-06T12:15:00+01:00",
+      "type": "video",
+      "media": "quiz/ia03.mp4",
+      "text": "Devoirs faits avec l'IA : triche ou outil ? 🤔\n\nA : Triche\nB : Outil, comme la calculatrice\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#ia #ecole #chatgpt #etudiant #sondage",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "networks": [
+        "tiktok"
+      ],
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-06T12:30:00+01:00",
+      "type": "video",
+      "media": "gta6/v17.mp4",
+      "text": "Lucia, première héroïne principale d'un GTA moderne 👑\n\n❤️ Like si t'es team Lucia\n👉 Abonne-toi.\n\n#gta6 #gtavi #gta #rockstargames #pourtoi",
+      "account": "chopper",
+      "ai_label": false,
+      "cover_ms": 1500,
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-06T18:30:00+01:00",
+      "type": "carousel",
+      "media": "t/89",
+      "text": "Tu cherches un job ? Fais relire ton CV par l'IA comme un recruteur 📄\n\nLe test des 6 secondes, les mots-clés manquants, des résultats au lieu des tâches. Sans rien inventer.\n\n📤 Envoie-le à quelqu'un qui postule.\n📌 Enregistre pour ta prochaine offre.\n\n#cv #emploi #recherchedemploi #chatgpt #ia",
+      "hook": "v3",
+      "networks": [
+        "tiktok"
+      ],
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-06T19:00:00+01:00",
+      "type": "video",
+      "media": "quiz/gta03.mp4",
+      "text": "Dans GTA 6, tu roules en quoi ? 🤔\n\nA : Voiture\nB : Moto\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#gta6 #gtavi #gta #rockstargames #pourtoi",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "account": "chopper",
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-06T21:00:00+01:00",
+      "type": "video",
+      "media": "quiz/gj03.mp4",
+      "text": "Retraite : à quel âge ? 🤔\n\nA : 62 ans ou moins\nB : 64 ans ou plus\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#debat #sondage #retraite #travail #question",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "account": "giletjaune",
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-07T12:15:00+01:00",
+      "type": "video",
+      "media": "quiz/ia04.mp4",
+      "text": "Tu parles à l'IA ou tu tapes ? 🤔\n\nA : Je lui parle\nB : Je tape tout\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#ia #chatgpt #astuceia #gemini #sondage",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "networks": [
+        "tiktok"
+      ],
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-07T18:30:00+01:00",
+      "type": "carousel",
+      "media": "t/83",
+      "text": "Un SMS bizarre ? Colle ce prompt avant de cliquer 🛡️\n\nLe prompt détecteur, la vérification des liens, les 3 signaux universels et quoi faire si c'est trop tard (33700, opposition bancaire).\n\n📤 Envoie-le à tes parents.\n📌 Enregistre au cas où.\n\n#arnaque #securite #ia #chatgpt #astuce",
+      "hook": "v3",
+      "networks": [
+        "tiktok"
+      ],
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-07T19:00:00+01:00",
+      "type": "video",
+      "media": "quiz/gta04.mp4",
+      "text": "La police arrive : tu fais quoi ? 🤔\n\nA : Je fonce, course-poursuite\nB : Je me planque\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#gta6 #gtavi #gta #rockstargames #pourtoi",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "account": "chopper",
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-07T21:00:00+01:00",
+      "type": "video",
+      "media": "quiz/gj04.mp4",
+      "text": "Vote blanc : il doit compter ? 🤔\n\nA : Oui, comme un vrai vote\nB : Non, ça bloquerait tout\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#debat #sondage #voteblanc #presidentielle2027 #question",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "account": "giletjaune",
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-08T12:15:00+01:00",
+      "type": "video",
+      "media": "quiz/ia05.mp4",
+      "text": "Ton médecin utilise l'IA : ça te rassure ? 🤔\n\nA : Oui, deux avis valent mieux\nB : Non, ça m'inquiète\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#ia #sante #medecin #chatgpt #sondage",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "networks": [
+        "tiktok"
+      ],
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-08T12:30:00+01:00",
+      "type": "video",
+      "media": "gta6/v18.mp4",
+      "text": "Le saut en parachute de GTA 6 : ta note sur 10 ? 🪂\n\n💬 Ta note en commentaire\n👉 Abonne-toi.\n\n#gta6 #gtavi #gta #rockstargames #pourtoi",
+      "account": "chopper",
+      "ai_label": false,
+      "cover_ms": 1500,
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-08T18:30:00+01:00",
+      "type": "carousel",
+      "media": "t/71",
+      "text": "4 prompts pour des résumés vraiment utiles ✂️\n\n4 prompts à copier-coller pour des résumés vraiment utiles : décider, expliquer, réviser.\n\n📌 Enregistre, tu vas t'en resservir.\n💬 Tu utilises ChatGPT, Claude ou Gemini ?\n\n#chatgpt #prompt #ia #astuceia #productivite",
+      "hook": "v3",
+      "networks": [
+        "tiktok"
+      ],
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-08T19:00:00+01:00",
+      "type": "video",
+      "media": "quiz/gta05.mp4",
+      "text": "Tu joues le plus avec qui ? 🤔\n\nA : Jason\nB : Lucia\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#gta6 #gtavi #lucia #jason #pourtoi",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "account": "chopper",
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-08T21:00:00+01:00",
+      "type": "video",
+      "media": "quiz/gj05.mp4",
+      "text": "Pâtes, lait, œufs : zéro TVA ? 🤔\n\nA : Oui, c'est vital\nB : Non, les prix resteront hauts\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#debat #sondage #courses #pouvoirdachat #question",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "account": "giletjaune",
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-09T12:15:00+01:00",
+      "type": "video",
+      "media": "quiz/ia06.mp4",
+      "text": "Tu dis merci à ChatGPT ? 🤔\n\nA : Toujours, on ne sait jamais\nB : Non, c'est une machine\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#ia #chatgpt #humour #claude #sondage",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "networks": [
+        "tiktok"
+      ],
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-09T18:30:00+01:00",
+      "type": "carousel",
+      "media": "t/100",
+      "text": "Ce week-end, montre ces 3 usages de l'IA à tes parents 📱\n\nLe mode vocal, la photo qui explique, le détecteur d'arnaques. Ils vont enfin trouver ça utile.\n\n📤 Envoie-le dans le groupe famille.\n💬 Tes parents utilisent l'IA ?\n\n#parents #ia #chatgpt #astuce #famille",
+      "hook": "v3",
+      "networks": [
+        "tiktok"
+      ],
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-09T19:00:00+01:00",
+      "type": "video",
+      "media": "quiz/gta06.mp4",
+      "text": "Pas encore de GTA 6 Online : ça te manque ? 🤔\n\nA : Oui, je n'attends que ça\nB : Non, le solo me suffit\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#gta6 #gtavi #gtaonline #gta #pourtoi",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "account": "chopper",
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-09T21:00:00+01:00",
+      "type": "video",
+      "media": "quiz/gj06.mp4",
+      "text": "Péage gratuit pour aller bosser ? 🤔\n\nA : Oui, travailler coûte trop cher\nB : Non, quelqu'un paiera quand même\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#debat #sondage #peage #travail #question",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "account": "giletjaune",
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-10T12:15:00+01:00",
+      "type": "video",
+      "media": "quiz/ia07.mp4",
+      "text": "Une lettre de motivation écrite par l'IA : OK ? 🤔\n\nA : Oui, tout le monde le fait\nB : Non, ça se voit\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#ia #emploi #cv #chatgpt #sondage",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "networks": [
+        "tiktok"
+      ],
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-10T12:30:00+01:00",
+      "type": "video",
+      "media": "gta6/v19.mp4",
+      "text": "Vice City, San Andreas, GTA 4, GTA 5 ou GTA 6 ? 🏆\n\n💬 Le meilleur de tous les temps, c'est lequel ?\n👉 Abonne-toi.\n\n#gta6 #gtavi #gta #rockstargames #pourtoi",
+      "account": "chopper",
+      "ai_label": false,
+      "cover_ms": 1500,
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-10T18:30:00+01:00",
+      "type": "carousel",
+      "media": "t/93",
+      "text": "Avant ton prochain achat à plus de 100 €, demande ça à l'IA 🛒\n\nLe besoin réel, le comparatif avec sources, l'avocat du diable. Tu vas éviter au moins un mauvais achat.\n\n📌 Enregistre pour ton prochain achat.\n💬 Ton pire achat regretté ?\n\n#consommation #argent #ia #chatgpt #astuce",
+      "hook": "v3",
+      "networks": [
+        "tiktok"
+      ],
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-10T19:00:00+01:00",
+      "type": "video",
+      "media": "quiz/gta07.mp4",
+      "text": "Au feu rouge dans GTA 6 ? 🤔\n\nA : Je m'arrête, promis\nB : C'est quoi un feu rouge ?\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#gta6 #gtavi #gta #rockstargames #pourtoi",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "account": "chopper",
+      "serie": "relance-2027-01"
+    },
+    {
+      "at": "2027-01-10T21:00:00+01:00",
+      "type": "video",
+      "media": "quiz/gj07.mp4",
+      "text": "À la fin du mois, il te reste quoi ? 🤔\n\nA : Un peu de côté\nB : Rien, ou un découvert\n\n💬 Réponds A ou B en commentaire.\n👉 Abonne-toi : une question par jour.\n\n#debat #sondage #findemois #pouvoirdachat #question",
+      "ai_label": false,
+      "cover_ms": 1000,
+      "format": "question",
+      "account": "giletjaune",
+      "serie": "relance-2027-01"
     }
   ],
   "accounts": {
@@ -2506,7 +2868,8 @@
     },
     "ordre": {
       "network": "tiktok",
-      "channel_id": "6abe5c48ea19ca0bde4333b6"
+      "channel_id": "6abe5c48ea19ca0bde4333b6",
+      "paused": true
     },
     "chopper": {
       "network": "tiktok",
